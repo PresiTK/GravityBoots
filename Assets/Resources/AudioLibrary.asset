@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 696be02acc2cdb54d89f310af7eef235, type: 3}
+  m_Name: AudioLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::AudioLibrary
+  mixer: {fileID: 24100000, guid: 6f99b540776da36498b3d5a850311718, type: 2}
+  musicGroup: {fileID: -728480818153049471, guid: 6f99b540776da36498b3d5a850311718, type: 2}
+  sfxGroup: {fileID: 7668131248501707685, guid: 6f99b540776da36498b3d5a850311718, type: 2}
+  masterParameter: MasterVolume
+  musicParameter: MusicVolume
+  sfxParameter: SFXVolume
+  music: {fileID: 8300000, guid: e3cf0a8aeeebe2b499f66458cfeac576, type: 3}
+  gravitySwitch: {fileID: 8300000, guid: 7523c15999e7c7c42986825413b6efa7, type: 3}
+  glassBreak: {fileID: 8300000, guid: e18f35a772235a74a8a1fe32e4f0bd09, type: 3}
+  death: {fileID: 8300000, guid: 0a692c1d77bc1f44c96b60959c920ecc, type: 3}
+  uiClick: {fileID: 8300000, guid: a12590984331f654380efaf1ca486336, type: 3}
+  blackHole: {fileID: 8300000, guid: 1e40ddae1d4bc6546a74b1c791bfefcb, type: 3}
+  blackHolePeak: 4.55
+  whiteHole: {fileID: 8300000, guid: 8ebe833f158398b4da85c82d8d51cdd5, type: 3}
+  whiteHolePeak: 2.4
+  spikeDeath: {fileID: 8300000, guid: 84a4a7badb4a0224988d4375e1c80034, type: 3}
+  air: {fileID: 8300000, guid: 58f8e30383857ec41ae5201f6e642c8d, type: 3}
+  steps:
+  - {fileID: 8300000, guid: 8b6d3497c87b71644bc6d0f825ac3a65, type: 3}
+  - {fileID: 8300000, guid: 2183181977b29724b8378270ea7e1798, type: 3}
+  - {fileID: 8300000, guid: 025b23b1fd17af249a146a6953abdc77, type: 3}
+  - {fileID: 8300000, guid: e37fa357539a09a47a8303beb416ac7e, type: 3}
+  - {fileID: 8300000, guid: 5b23d705c464b98449da828cb11396de, type: 3}
+  - {fileID: 8300000, guid: f94d7dc0330e637488ab1b0a7724b8ab, type: 3}
+  - {fileID: 8300000, guid: 7dc7994823c04ac478c478f550ff8b46, type: 3}
+  - {fileID: 8300000, guid: 362a626f6b10817439edf1db412b73a2, type: 3}
+  shoot: {fileID: 8300000, guid: e47ed20bdb08d174cbc23ea3210c523c, type: 3}
+  killCell: {fileID: 8300000, guid: 7d9620cf5c26fda478a2f91599f25bad, type: 3}
